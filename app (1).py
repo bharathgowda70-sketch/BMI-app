@@ -7,8 +7,7 @@ Original file is located at
     https://colab.research.google.com/drive/1iINhZoAp083siUG9D-OuirvMMPe0LPEB
 """
 
-import sys
-!{sys.executable} -m pip install streamlit
+
 
 import streamlit as st
 
